@@ -1,0 +1,13 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Dataset and trained model artifacts
+data/
+models/
+
+# Python / Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
