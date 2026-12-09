@@ -29,6 +29,15 @@ python -m streamlit run app/app.py
 
 *(On Linux/macOS, replace `venv\Scripts\activate` with `source venv/bin/activate`.)*
 
+> **Netlify deployment note:** Netlify builds the separate Vite frontend in `web/` with Node.js 22 and `npm run build`, then publishes `web/dist/`. The frontend bundles `web/crop-doctor.onnx` and runs it in the browser; the deployment does not need Python. The Streamlit command above is for running the Python app locally.
+
+After replacing `models/final_model.keras`, regenerate the bundled model from the repository root in a separate Linux Python 3.11 environment:
+
+```bash
+python -m pip install tensorflow-cpu==2.15.1 h5py==3.16.0 onnx==1.17.0 tf2onnx==1.17.0
+python web/export-model.py
+```
+
 ---
 
 ## Model Card
