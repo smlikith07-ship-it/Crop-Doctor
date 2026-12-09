@@ -19,3 +19,6 @@ models/*
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+
+/web/node_modules/
+/web/dist/

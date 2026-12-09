@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Screen a leaf photo for common crop diseases with Crop Doctor.">
+    <meta name="theme-color" content="#0f3b24">
+    <title>Crop Doctor</title>
+    <link rel="stylesheet" href="/style.css">
+    <script type="module" src="/main.js"></script>
+  </head>
+  <body id="top">
+    <header class="topbar frame">
+      <a class="brand" href="#top">
+        <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">
+          <rect width="32" height="32" rx="10" fill="#c8f169"/>
+          <path d="M24 8C15 8 9 14 9 23c9 0 15-6 15-15Z" fill="#0f3b24"/>
+          <path d="m9 23 11-11" stroke="#c8f169" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        Crop Doctor
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#scan">Scan</a>
+        <a href="#samples">Samples</a>
+        <a href="#how-it-works">How it works</a>
+      </nav>
+    </header>
+    <main class="frame">
+      <section class="hero" aria-labelledby="hero-title">
+        <svg class="hero-leaf" viewBox="0 0 270 270" fill="none" aria-hidden="true">
+          <path d="M250 15C125 10 28 102 34 240 173 246 265 155 250 15Z" fill="currentColor" fill-opacity=".14"/>
+          <path d="M25 252 218 50M95 179l-4-65m4 65 90-13m-44-36 3-61m-3 61 66-13" stroke="currentColor" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span class="eyebrow">Plant health screening</span>
+        <h1 id="hero-title">Healthy Crops,<br>Diagnosed in Seconds</h1>
+        <p>Take or upload a photo of one leaf to screen for 38 plant conditions and get field guidance.</p>
+        <div class="controls">
+          <a class="button button-lime" href="#scan">Scan a Leaf</a>
+          <a class="button button-outline" href="#samples">Try a Sample</a>
+        </div>
+      </section>
+      <section class="panel scanner" id="scan" aria-labelledby="scan-title">
+        <h2 id="scan-title">Scan a leaf</h2>
+        <p>Use a sharp, well-lit photo with the leaf centered in the frame. Your photo stays on this device.</p>
+        <div class="drop-zone" id="drop-zone">
+          <input id="photo" type="file" accept=".jpg,.jpeg,.png,image/jpeg,image/png" hidden>
+          <div class="controls">
+            <button class="button button-lime" id="upload" type="button">Upload a photo</button>
+            <button class="button" id="take-photo" type="button">Take a photo</button>
+          </div>
+          <p>Or drop a JPG or PNG here · Up to 200 MB</p>
+        </div>
+        <noscript>Enable JavaScript to scan photos in your browser.</noscript>
+        <p id="status" class="status" role="status" hidden></p>
+        <figure id="preview" class="preview" hidden>
+          <img alt="Leaf photo selected for analysis">
+          <figcaption></figcaption>
+        </figure>
+        <div id="result" class="result"></div>
+      </section>
+      <section class="section" id="samples" aria-labelledby="samples-title">
+        <h2 id="samples-title">Try a sample</h2>
+        <div class="samples-grid" id="sample-cards"></div>
+      </section>
+      <section class="panel section" id="how-it-works">
+        <h2>How it works</h2>
+        <p>Crop Doctor resizes each leaf photo to 224 × 224 pixels and classifies it using the MobileNetV2 model trained on 38 PlantVillage classes. Results below 60% confidence do not include treatment steps.</p>
+        <p id="model-metrics"></p>
+        <p id="review-note" class="notice" hidden>Guidance has not been expert-reviewed. Consult a local agronomist or extension office before applying chemical treatments.</p>
+      </section>
+    </main>
+    <dialog id="camera" aria-labelledby="camera-title">
+      <h2 id="camera-title">Take a leaf photo</h2>
+      <video aria-label="Camera preview" autoplay playsinline muted></video>
+      <p id="camera-status" role="status"></p>
+      <form method="dialog" class="controls">
+        <button class="button button-lime" id="capture" type="button" disabled>Capture photo</button>
+        <button class="button" type="submit">Cancel</button>
+      </form>
+    </dialog>
+  </body>
+</html>
