@@ -1,0 +1,575 @@
+{
+  "reviewed": false,
+  "classes": {
+    "Apple - Apple Scab": {
+      "disease_name": "Apple Scab",
+      "crop": "Apple",
+      "pathogen_type": "fungal",
+      "severity": "medium",
+      "immediate_measures": [
+        "Prune and bag heavily spotted leaves and fallen foliage around the tree base rather than composting them.",
+        "Apply a university-extension-recommended protectant fungicide such as captan or wettable sulfur before upcoming rain events according to label intervals.",
+        "Avoid overhead sprinkler irrigation so tree foliage dries quickly after morning dew."
+      ],
+      "prevention_measures": [
+        "Rake and shred or remove all fallen apple leaves after autumn leaf drop to eliminate overwintering fungal spores.",
+        "Prune the canopy each winter to open airflow and plant scab-resistant apple cultivars when establishing new trees."
+      ]
+    },
+    "Apple - Black Rot": {
+      "disease_name": "Black Rot",
+      "crop": "Apple",
+      "pathogen_type": "fungal",
+      "severity": "high",
+      "immediate_measures": [
+        "Remove and destroy all shriveled mummified fruit, dead branches, and fire-blight-killed twigs from the orchard immediately.",
+        "Prune out visible branch cankers at least six inches below discolored wood using shears disinfected between cuts with 70% isopropyl alcohol.",
+        "Apply a labeled broad-spectrum orchard fungicide such as captan or mancozeb during wet weather to protect remaining fruit and foliage."
+      ],
+      "prevention_measures": [
+        "Burn or bury pruned brush piles and mummified fruit outside the orchard before spring budbreak.",
+        "Protect tree bark from mechanical mower wounds and winter sunscald to block fungal entry sites next season."
+      ]
+    },
+    "Apple - Cedar Apple Rust": {
+      "disease_name": "Cedar Apple Rust",
+      "crop": "Apple",
+      "pathogen_type": "fungal",
+      "severity": "medium",
+      "immediate_measures": [
+        "Inspect nearby eastern red cedar or ornamental juniper trees within a few hundred yards and prune off any orange gelatinous galls if accessible.",
+        "Apply a registered rust-active fungicide such as myclobutanil or sulfur during wet spring conditions per label directions.",
+        "Remove severely spotted leaves on young trees to reduce stress while preserving enough healthy canopy for photosynthesis."
+      ],
+      "prevention_measures": [
+        "Avoid planting new apple trees near red cedar or juniper windbreaks whenever site layout permits.",
+        "Choose rust-resistant apple varieties such as Liberty or Enterprise and time preventative spring sprays to pink-bud and petal-fall stages."
+      ]
+    },
+    "Apple - Healthy": {
+      "disease_name": "Healthy",
+      "crop": "Apple",
+      "pathogen_type": "healthy",
+      "severity": "low",
+      "immediate_measures": [
+        "Continue weekly visual scouting of both upper and lower leaf surfaces for early spots, curling, or mite stippling.",
+        "Water deeply at the root zone during dry spells rather than wetting the tree canopy.",
+        "Keep weeds and tall grass mowed beneath the dripline to maintain good air circulation."
+      ],
+      "prevention_measures": [
+        "Perform dormant winter pruning each year to keep an open canopy structure that dries rapidly after rain.",
+        "Clean up fallen leaves and dropped fruit in autumn to keep overwintering pathogen pressure low."
+      ]
+    },
+    "Blueberry - Healthy": {
+      "disease_name": "Healthy",
+      "crop": "Blueberry",
+      "pathogen_type": "healthy",
+      "severity": "low",
+      "immediate_measures": [
+        "Inspect shoot tips and lower leaves weekly to catch early signs of mummy berry, rust, or insect feeding.",
+        "Irrigate at soil level with drip lines to maintain even moisture for shallow roots without wetting foliage.",
+        "Check soil pH and keep a two-to-three-inch pine bark mulch layer around the root zone."
+      ],
+      "prevention_measures": [
+        "Prune out old, weak, and crossing canes during winter dormancy to improve airflow and sunlight penetration.",
+        "Maintain acidic soil pH between 4.5 and 5.5 and refresh organic mulch before each growing season."
+      ]
+    },
+    "Cherry (Including Sour) - Powdery Mildew": {
+      "disease_name": "Powdery Mildew",
+      "crop": "Cherry (Including Sour)",
+      "pathogen_type": "fungal",
+      "severity": "medium",
+      "immediate_measures": [
+        "Prune out heavily mildew-coated water sprouts and terminal shoots and dispose of them away from the orchard.",
+        "Spray wettable sulfur, potassium bicarbonate, or horticultural neem oil thoroughly over both upper and lower leaf surfaces.",
+        "Pause heavy nitrogen fertilizer applications this week so the tree does not push excess tender shoot growth."
+      ],
+      "prevention_measures": [
+        "Prune trees annually for an open canopy that lets sunlight and wind dry morning humidity quickly.",
+        "Remove root suckers promptly and clear fallen infected foliage from the orchard floor after harvest."
+      ]
+    },
+    "Cherry (Including Sour) - Healthy": {
+      "disease_name": "Healthy",
+      "crop": "Cherry (Including Sour)",
+      "pathogen_type": "healthy",
+      "severity": "low",
+      "immediate_measures": [
+        "Scout young terminal shoots and leaf undersides weekly for early white powdery patches or leaf-spot lesions.",
+        "Apply irrigation at the soil line early in the morning instead of using overhead sprinklers.",
+        "Remove tender root suckers around the trunk base so air moves freely under the canopy."
+      ],
+      "prevention_measures": [
+        "Prune during dry dormant weather to establish an open canopy with strong air circulation.",
+        "Balance nitrogen fertilization based on soil and leaf tests to avoid overly succulent shoot growth."
+      ]
+    },
+    "Corn (Maize) - Cercospora Leaf Spot (Gray Leaf Spot)": {
+      "disease_name": "Cercospora Leaf Spot (Gray Leaf Spot)",
+      "crop": "Corn (Maize)",
+      "pathogen_type": "fungal",
+      "severity": "medium",
+      "immediate_measures": [
+        "Walk multiple field rows to measure whether rectangular lesions have reached the ear leaf before grain fill completes.",
+        "Apply a labeled strobilurin or triazole foliar fungicide if economic thresholds are met on susceptible hybrids between tasseling and milk stage.",
+        "Avoid overhead irrigation during humid, overcast periods that prolong leaf wetness above 12 hours."
+      ],
+      "prevention_measures": [
+        "Rotate fields out of continuous corn into soybeans or small grains for one to two seasons.",
+        "Select corn hybrids with high Gray Leaf Spot resistance ratings and manage heavy surface corn residue after harvest."
+      ]
+    },
+    "Corn (Maize) - Common Rust": {
+      "disease_name": "Common Rust",
+      "crop": "Corn (Maize)",
+      "pathogen_type": "fungal",
+      "severity": "medium",
+      "immediate_measures": [
+        "Check upper ear leaves for spreading cinnamon-brown pustules, especially in sweet corn or seed corn plots.",
+        "Apply a registered foliar fungicide per extension thresholds if pustules are rapidly increasing before silking in high-value sweet corn.",
+        "Remove volunteer corn seedlings near field borders that act as local spore bridges."
+      ],
+      "prevention_measures": [
+        "Plant corn hybrids carrying strong genetic resistance to common rust next season.",
+        "Sow within the earliest recommended local planting window so crops mature before late-summer spore buildup peaks."
+      ]
+    },
+    "Corn (Maize) - Northern Leaf Blight": {
+      "disease_name": "Northern Leaf Blight",
+      "crop": "Corn (Maize)",
+      "pathogen_type": "fungal",
+      "severity": "medium",
+      "immediate_measures": [
+        "Scout ear leaves and the two leaves above the ear for long, cigar-shaped gray-green lesions.",
+        "Apply a labeled foliar fungicide around tasseling to silking if lesions are active on upper leaves of susceptible hybrids.",
+        "In small plots, strip and discard severely blighted lowest leaves and switch watering to early-morning soil furrows."
+      ],
+      "prevention_measures": [
+        "Rotate corn with non-host broadleaf crops such as soybeans for at least one to two years.",
+        "Plant hybrids with Ht resistance genes or strong partial resistance and incorporate or shred heavily infected stover after harvest."
+      ]
+    },
+    "Corn (Maize) - Healthy": {
+      "disease_name": "Healthy",
+      "crop": "Corn (Maize)",
+      "pathogen_type": "healthy",
+      "severity": "low",
+      "immediate_measures": [
+        "Continue scouting lower and ear-level leaves weekly from vegetative growth through silking.",
+        "Keep field borders and rows free of grassy weeds that restrict airflow and harbor pests.",
+        "Irrigate early in the day when needed so foliage dries before nightfall."
+      ],
+      "prevention_measures": [
+        "Maintain a multi-year crop rotation with legumes or small grains to break foliar pathogen cycles.",
+        "Choose regionally adapted, disease-resistant hybrids and avoid excessive planting density."
+      ]
+    },
+    "Grape - Black Rot": {
+      "disease_name": "Black Rot",
+      "crop": "Grape",
+      "pathogen_type": "fungal",
+      "severity": "high",
+      "immediate_measures": [
+        "Hand-pick and destroy all infected leaves, tendrils, and shriveled black berry mummies from the vines and ground.",
+        "Pull excess shaded basal leaves around fruit clusters and tuck shoots cleanly onto trellis wires to speed drying.",
+        "Apply a labeled vineyard protectant fungicide such as mancozeb, captan, or myclobutanil before forecasted rain."
+      ],
+      "prevention_measures": [
+        "Remove every mummified cluster from trellis wires and clean vineyard floors during winter dormant pruning.",
+        "Train vines on well-spaced trellises with low mowed row middles to maximize airflow and sunlight on fruit zones."
+      ]
+    },
+    "Grape - Esca (Black Measles)": {
+      "disease_name": "Esca (Black Measles)",
+      "crop": "Grape",
+      "pathogen_type": "fungal",
+      "severity": "high",
+      "immediate_measures": [
+        "Tag symptomatic vines so they are pruned separately from healthy vines and never pruned during wet weather.",
+        "Remove dead cordons or spurs back to clean, unstained wood and burn or remove cut wood from the vineyard.",
+        "Sanitize loppers and saws between every vine with 70% isopropyl alcohol and seal large pruning cuts with an approved wound protectant."
+      ],
+      "prevention_measures": [
+        "Schedule annual pruning for late winter during dry, sunny weather when spore release is lowest and wounds heal fastest.",
+        "Minimize large trunk cuts and avoid severe drought or overcropping stress on mature grapevines."
+      ]
+    },
+    "Grape - Leaf Blight (Isariopsis Leaf Spot)": {
+      "disease_name": "Leaf Blight (Isariopsis Leaf Spot)",
+      "crop": "Grape",
+      "pathogen_type": "fungal",
+      "severity": "medium",
+      "immediate_measures": [
+        "Remove and bag heavily spotted lower leaves to reduce spore splash upward into the fruiting canopy.",
+        "Apply an extension-approved copper or vineyard protectant fungicide if active disease pressure threatens early defoliation.",
+        "Avoid overhead irrigation and thin crowded shoots to dry morning dew faster."
+      ],
+      "prevention_measures": [
+        "Rake and destroy fallen grape leaves after autumn leaf drop to cut overwintering inoculum.",
+        "Maintain balanced vine vigor and open canopy shoot positioning throughout the next growing season."
+      ]
+    },
+    "Grape - Healthy": {
+      "disease_name": "Healthy",
+      "crop": "Grape",
+      "pathogen_type": "healthy",
+      "severity": "low",
+      "immediate_measures": [
+        "Continue weekly checks of leaves and young berry clusters for early black rot spots or powdery mildew.",
+        "Tuck vigorous shoots onto trellis wires and pull shaded leaves lightly around clusters for airflow.",
+        "Irrigate strictly at the root zone with drip lines rather than wetting the canopy."
+      ],
+      "prevention_measures": [
+        "Prune vines cleanly each winter and remove all mummified berries and prunings from the vineyard.",
+        "Keep understory weeds mowed short to minimize morning humidity around lower canes."
+      ]
+    },
+    "Orange - Huanglongbing (Citrus Greening)": {
+      "disease_name": "Huanglongbing (Citrus Greening)",
+      "crop": "Orange",
+      "pathogen_type": "bacterial",
+      "severity": "high",
+      "immediate_measures": [
+        "Contact your state or county agricultural extension office immediately for official PCR confirmation because HLB is a regulated quarantine disease.",
+        "Suppress Asian citrus psyllid insect vectors immediately using approved horticultural oils, insecticidal soaps, or targeted insecticides.",
+        "Isolate or remove confirmed infected trees promptly according to local extension rules so psyllids cannot spread bacteria to healthy citrus."
+      ],
+      "prevention_measures": [
+        "Plant only certified disease-free nursery citrus trees grown in psyllid-proof screenhouses.",
+        "Monitor new flush growth year-round with yellow sticky traps and never transport citrus budwood or clippings across quarantine lines."
+      ]
+    },
+    "Peach - Bacterial Spot": {
+      "disease_name": "Bacterial Spot",
+      "crop": "Peach",
+      "pathogen_type": "bacterial",
+      "severity": "medium",
+      "immediate_measures": [
+        "Prune out dead twigs and dark stem cankers during dry weather and dispose of clippings outside the orchard.",
+        "Apply a labeled low-rate copper bactericide or oxytetracycline spray only if recommended for the current growth stage without risking leaf burn.",
+        "Avoid overhead irrigation and stay out of orchard rows while foliage is wet with dew or rain."
+      ],
+      "prevention_measures": [
+        "Plant bacterial-spot-resistant peach cultivars and establish windbreaks on sandy sites to prevent blowing-sand leaf wounds.",
+        "Apply dormant copper sprays at autumn leaf drop and spring bud swell to knock down overwintering bacteria."
+      ]
+    },
+    "Peach - Healthy": {
+      "disease_name": "Healthy",
+      "crop": "Peach",
+      "pathogen_type": "healthy",
+      "severity": "low",
+      "immediate_measures": [
+        "Inspect new shoot leaves and developing fruit weekly for angular shot-hole spots or gummosis.",
+        "Deliver water at the base of the tree rather than wetting leaves with overhead sprinklers.",
+        "Avoid excessive mid-season nitrogen feeding that produces soft, disease-prone foliage."
+      ],
+      "prevention_measures": [
+        "Prune peach trees annually into an open-center vase shape for maximum sun exposure and airflow.",
+        "Clear fallen leaves and mummified stone fruit from the orchard floor each autumn."
+      ]
+    },
+    "Bell Pepper - Bacterial Spot": {
+      "disease_name": "Bacterial Spot",
+      "crop": "Bell Pepper",
+      "pathogen_type": "bacterial",
+      "severity": "high",
+      "immediate_measures": [
+        "Remove and bag heavily spotted leaves or uproot isolated badly infected plants to slow spread across the bed.",
+        "Spray fixed copper combined with mancozeb where locally registered to shield healthy upper leaves during wet weather.",
+        "Stop all overhead watering immediately and avoid touching or harvesting peppers while plants are wet."
+      ],
+      "prevention_measures": [
+        "Sow certified disease-free or hot-water-treated pepper seed and choose bacterial-spot-resistant cultivars.",
+        "Rotate beds away from peppers, tomatoes, and eggplants for at least two to three years and mulch soil to block splash."
+      ]
+    },
+    "Bell Pepper - Healthy": {
+      "disease_name": "Healthy",
+      "crop": "Bell Pepper",
+      "pathogen_type": "healthy",
+      "severity": "low",
+      "immediate_measures": [
+        "Scout lower leaves weekly for tiny water-soaked spots with yellow halos after rainstorms.",
+        "Keep organic straw or plastic mulch intact around stems to prevent soil splash onto foliage.",
+        "Water consistently at the root zone using drip irrigation in the morning."
+      ],
+      "prevention_measures": [
+        "Rotate nightshade crops out of the same plot every two to three seasons.",
+        "Start next season with clean transplants and sanitize stakes, cages, and seedling trays before reuse."
+      ]
+    },
+    "Potato - Early Blight": {
+      "disease_name": "Early Blight",
+      "crop": "Potato",
+      "pathogen_type": "fungal",
+      "severity": "medium",
+      "immediate_measures": [
+        "Remove heavily blighted oldest lower leaves and discard them away from the garden or field.",
+        "Apply a labeled protectant fungicide such as chlorothalonil, mancozeb, or copper on a seven-to-ten-day schedule.",
+        "Water only at the soil line early in the morning and verify plants are not deficient in nitrogen or potassium."
+      ],
+      "prevention_measures": [
+        "Plant certified disease-free seed potatoes and rotate out of potatoes, tomatoes, and eggplants for two to three years.",
+        "Remove all potato vines after harvest and maintain balanced soil fertility so foliage resists early senescence."
+      ]
+    },
+    "Potato - Late Blight": {
+      "disease_name": "Late Blight",
+      "crop": "Potato",
+      "pathogen_type": "fungal",
+      "severity": "high",
+      "immediate_measures": [
+        "Pull and seal isolated infected plants in plastic bags immediately and destroy any nearby cull potato piles because late blight spreads explosively.",
+        "Apply a targeted late-blight fungicide registered for your area immediately to protect remaining healthy potato and tomato foliage.",
+        "Halt all overhead irrigation immediately and check neighboring tomato plantings for water-soaked blotches."
+      ],
+      "prevention_measures": [
+        "Use strictly certified blight-free seed tubers next season and rogue all volunteer potato plants emerging in spring.",
+        "Plant late-blight-resistant potato varieties, hill soil deeply over tubers, and wait two weeks after vine kill before digging."
+      ]
+    },
+    "Potato - Healthy": {
+      "disease_name": "Healthy",
+      "crop": "Potato",
+      "pathogen_type": "healthy",
+      "severity": "low",
+      "immediate_measures": [
+        "Check lower leaves and undersides weekly during cool, rainy weather for target rings or water-soaked lesions.",
+        "Keep soil hilled cleanly around stems to protect developing tubers from light and spores.",
+        "Irrigate at the base in the morning so the canopy dries quickly."
+      ],
+      "prevention_measures": [
+        "Buy certified disease-free seed tubers each season and never plant leftover grocery potatoes.",
+        "Rotate potatoes on a three-year cycle away from other nightshade crops."
+      ]
+    },
+    "Raspberry - Healthy": {
+      "disease_name": "Healthy",
+      "crop": "Raspberry",
+      "pathogen_type": "healthy",
+      "severity": "low",
+      "immediate_measures": [
+        "Scout primocanes and leaf undersides weekly for rust pustules, leaf spots, or spider mite webbing.",
+        "Maintain weed-free narrow rows and irrigate at the base via drip lines.",
+        "Tie upright fruiting canes to trellis wires so air circulates evenly through the bramble row."
+      ],
+      "prevention_measures": [
+        "Prune out spent floricanes right after harvest and thin weak canes every spring for airflow.",
+        "Source certified virus-free nursery stock whenever planting new raspberry beds."
+      ]
+    },
+    "Soybean - Healthy": {
+      "disease_name": "Healthy",
+      "crop": "Soybean",
+      "pathogen_type": "healthy",
+      "severity": "low",
+      "immediate_measures": [
+        "Continue routine weekly scouting across multiple field zones for frogeye leaf spot, rust, or pod-feeding pests.",
+        "Keep field edges and row middles free of weeds that trap canopy humidity.",
+        "Avoid unnecessary foliar sprays when leaf tissue is healthy and pest thresholds are not met."
+      ],
+      "prevention_measures": [
+        "Rotate soybeans with corn or small grains to suppress residue-borne foliar pathogens.",
+        "Plant high-vigor, disease-resistant soybean varieties matched to local field history."
+      ]
+    },
+    "Squash - Powdery Mildew": {
+      "disease_name": "Powdery Mildew",
+      "crop": "Squash",
+      "pathogen_type": "fungal",
+      "severity": "medium",
+      "immediate_measures": [
+        "Clip off the oldest heavily white-coated leaves carefully into a bag without shaking spores onto young center growth.",
+        "Spray potassium bicarbonate, wettable sulfur, horticultural oil, or a labeled cucurbit fungicide thoroughly over upper and lower leaf surfaces.",
+        "Water strictly at the base of the plant in the morning and thin surrounding weeds for better airflow."
+      ],
+      "prevention_measures": [
+        "Choose powdery-mildew-resistant squash and pumpkin varieties for next season's planting.",
+        "Give cucurbit vines generous full-sun spacing and destroy all vines immediately after final harvest."
+      ]
+    },
+    "Strawberry - Leaf Scorch": {
+      "disease_name": "Leaf Scorch",
+      "crop": "Strawberry",
+      "pathogen_type": "fungal",
+      "severity": "medium",
+      "immediate_measures": [
+        "Trim and discard heavily purple-spotted leaves and dead foliage around strawberry crowns.",
+        "Apply a labeled strawberry protectant fungicide such as captan or copper if cool, wet weather continues and new leaves show spotting.",
+        "Switch from overhead sprinklers to drip irrigation and avoid picking or working wet beds."
+      ],
+      "prevention_measures": [
+        "Plant leaf-scorch-resistant strawberry cultivars on raised beds with clean straw mulch to stop soil splash.",
+        "Renovate beds right after harvest by removing old foliage and thinning crowded runner plants."
+      ]
+    },
+    "Strawberry - Healthy": {
+      "disease_name": "Healthy",
+      "crop": "Strawberry",
+      "pathogen_type": "healthy",
+      "severity": "low",
+      "immediate_measures": [
+        "Check older outer leaves weekly for small purple spots or marginal browning after rain.",
+        "Maintain clean straw mulch between plants and fruit clusters to keep berries dry and clean.",
+        "Water deeply at the root zone in the morning hours."
+      ],
+      "prevention_measures": [
+        "Renovate perennial beds annually after harvest and space crowns cleanly for good air movement.",
+        "Establish new plantings with certified disease-free strawberry plugs in well-drained soil."
+      ]
+    },
+    "Tomato - Bacterial Spot": {
+      "disease_name": "Bacterial Spot",
+      "crop": "Tomato",
+      "pathogen_type": "bacterial",
+      "severity": "high",
+      "immediate_measures": [
+        "Prune off badly spotted lower leaves into a trash bag and remove any severely stunted young transplants.",
+        "Apply a labeled fixed-copper bactericide (often paired with mancozeb where permitted) to protect unspotted upper growth.",
+        "Stop overhead watering and do not prune, tie, or harvest tomatoes while foliage is wet."
+      ],
+      "prevention_measures": [
+        "Use certified pathogen-free or hot-water-treated tomato seed and inspect nursery transplants carefully before planting.",
+        "Rotate beds away from tomatoes, peppers, and potatoes for three years and sanitize stakes and cages between seasons."
+      ]
+    },
+    "Tomato - Early Blight": {
+      "disease_name": "Early Blight",
+      "crop": "Tomato",
+      "pathogen_type": "fungal",
+      "severity": "medium",
+      "immediate_measures": [
+        "Prune off infected lower leaves up to 12 inches above the soil line and dispose of them off-site.",
+        "Spread clean straw or plastic mulch beneath plants to block soil spores from splashing onto lower stems.",
+        "Apply an extension-recommended protectant fungicide such as chlorothalonil, copper, or Bacillus biofungicide every seven to ten days."
+      ],
+      "prevention_measures": [
+        "Stake or trellis tomatoes with wide plant spacing so foliage dries rapidly after morning dew.",
+        "Rotate nightshade crops to fresh ground for at least two to three years and clear all tomato debris after harvest."
+      ]
+    },
+    "Tomato - Late Blight": {
+      "disease_name": "Late Blight",
+      "crop": "Tomato",
+      "pathogen_type": "fungal",
+      "severity": "high",
+      "immediate_measures": [
+        "Remove and bag infected plants or severely blighted stems immediately in sealed plastic bags to stop airborne spore spread.",
+        "Spray remaining healthy tomatoes immediately with an extension-recommended late-blight protectant fungicide.",
+        "Halt all overhead watering and alert nearby gardeners or growers if late blight is confirmed in your area."
+      ],
+      "prevention_measures": [
+        "Plant late-blight-resistant tomato cultivars such as Mountain Magic or Defiant next season.",
+        "Destroy volunteer tomato and potato plants early in spring and buy transplants only from inspected disease-free nurseries."
+      ]
+    },
+    "Tomato - Leaf Mold": {
+      "disease_name": "Leaf Mold",
+      "crop": "Tomato",
+      "pathogen_type": "fungal",
+      "severity": "medium",
+      "immediate_measures": [
+        "Open greenhouse or high-tunnel vents, roll up sidewalls, and run circulation fans to drop relative humidity below 85%.",
+        "Prune and bag heavily molded lower leaves carefully and thin dense suckers for stronger airflow.",
+        "Apply a labeled copper or protectant fungicide targeted to leaf undersides if humidity remains high."
+      ],
+      "prevention_measures": [
+        "Choose leaf-mold-resistant tomato hybrids for greenhouse and high-tunnel production next season.",
+        "Sanitize greenhouse structures, benches, and stakes between crops and water exclusively at soil level in the morning."
+      ]
+    },
+    "Tomato - Septoria Leaf Spot": {
+      "disease_name": "Septoria Leaf Spot",
+      "crop": "Tomato",
+      "pathogen_type": "fungal",
+      "severity": "medium",
+      "immediate_measures": [
+        "Strip and discard spotted lower leaves as soon as black-specked gray centers appear and wash hands and shears afterward.",
+        "Apply clean mulch around plant bases and switch completely to morning drip or base watering.",
+        "Spray a labeled protectant fungicide such as chlorothalonil, mancozeb, or copper to shield upper leaves."
+      ],
+      "prevention_measures": [
+        "Control solanaceous weeds like horse nettle and black nightshade around beds that harbor Septoria overwinter.",
+        "Remove every tomato vine at the end of the season and rotate tomatoes out of that bed for two to three years."
+      ]
+    },
+    "Tomato - Spider Mites (Two-Spotted Spider Mite)": {
+      "disease_name": "Spider Mites (Two-Spotted Spider Mite)",
+      "crop": "Tomato",
+      "pathogen_type": "pest",
+      "severity": "medium",
+      "immediate_measures": [
+        "Rinse leaf undersides thoroughly with a firm stream of water or prune heavily webbed leaves into a sealed bag.",
+        "Apply insecticidal soap, horticultural oil, or a targeted miticide directly to leaf undersides where mites feed and lay eggs.",
+        "Avoid broad-spectrum pyrethroid insecticides that kill beneficial predatory mites and trigger worse outbreaks."
+      ],
+      "prevention_measures": [
+        "Keep tomato plants steadily irrigated and reduce dusty pathways because drought-stressed, dusty plants suffer worst.",
+        "Inspect new transplants with a hand lens before planting and release predatory mites early in greenhouse crops."
+      ]
+    },
+    "Tomato - Target Spot": {
+      "disease_name": "Target Spot",
+      "crop": "Tomato",
+      "pathogen_type": "fungal",
+      "severity": "medium",
+      "immediate_measures": [
+        "Prune out diseased lower leaves and open dense inner canopy branches so light and air reach lower stems.",
+        "Apply a registered protectant fungicide such as chlorothalonil or rotate FRAC-distinct fungicides per label instructions.",
+        "Water only at the soil line early in the day to shorten overnight leaf wetness."
+      ],
+      "prevention_measures": [
+        "Use wider row spacing and sturdy vertical trellising to prevent humid microclimates next season.",
+        "Rotate away from tomatoes and other nightshades for at least two years and remove all crop residue after harvest."
+      ]
+    },
+    "Tomato - Yellow Leaf Curl Virus": {
+      "disease_name": "Yellow Leaf Curl Virus",
+      "crop": "Tomato",
+      "pathogen_type": "viral",
+      "severity": "high",
+      "immediate_measures": [
+        "Rogue and bag symptomatic young tomato plants immediately because there is no chemical cure once infected.",
+        "Control silverleaf whitefly vectors right away using yellow sticky traps, insecticidal soaps, or targeted whitefly treatments.",
+        "Pull nearby flowering weeds around the field edge that shelter whiteflies and virus reservoirs."
+      ],
+      "prevention_measures": [
+        "Plant TYLCV-resistant tomato varieties in regions with seasonal whitefly pressure.",
+        "Grow seedlings under fine insect-exclusion netting and use UV-reflective silver mulch in next season's beds."
+      ]
+    },
+    "Tomato - Mosaic Virus": {
+      "disease_name": "Mosaic Virus",
+      "crop": "Tomato",
+      "pathogen_type": "viral",
+      "severity": "high",
+      "immediate_measures": [
+        "Uproot and bag infected plants immediately without brushing them against healthy neighboring tomatoes.",
+        "Wash hands thoroughly with soap and water and soak pruning tools, stakes, and ties in 10% household bleach or trisodium phosphate solution.",
+        "Do not save seeds or take cuttings from any plants in the affected row."
+      ],
+      "prevention_measures": [
+        "Select tomato varieties bred with ToMV or TMV genetic resistance next season.",
+        "Sanitize all greenhouse benches, pots, and trellising gear between crops and wash hands after handling tobacco products before touching seedlings."
+      ]
+    },
+    "Tomato - Healthy": {
+      "disease_name": "Healthy",
+      "crop": "Tomato",
+      "pathogen_type": "healthy",
+      "severity": "low",
+      "immediate_measures": [
+        "Check lower leaves and undersides weekly for early spots, curling, or mite stippling.",
+        "Keep a clean mulch layer under plants and deliver water strictly at the base in the morning.",
+        "Prune low suckers lightly and keep plants tied upright to maintain steady airflow."
+      ],
+      "prevention_measures": [
+        "Rotate tomatoes out of the same bed for two to three years away from potatoes, peppers, and eggplants.",
+        "Remove all plant debris at season end and disinfect stakes and cages before storage."
+      ]
+    }
+  }
+}

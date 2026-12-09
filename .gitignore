@@ -3,9 +3,17 @@ venv/
 .venv/
 env/
 
-# Dataset and trained model artifacts
-data/
-models/
+# Raw dataset and split directories (keep data/disease_measures.json tracked)
+data/raw/
+data/train/
+data/val/
+
+# Ignore training caches/checkpoints while keeping final inference artifacts tracked
+models/*
+!models/final_model.keras
+!models/labels.json
+!models/classes.json
+!models/history.json
 
 # Python / Jupyter caches
 __pycache__/

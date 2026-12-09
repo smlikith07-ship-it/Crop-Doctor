@@ -1,0 +1,69 @@
+{
+  "dataset": "PlantVillage (RGB color subset)",
+  "num_classes": 38,
+  "val_samples": 10861,
+  "val_accuracy": 0.954516,
+  "val_top3_accuracy": 0.994476,
+  "top_confused_pairs": [
+    {
+      "true_label": "Tomato - Spider Mites (Two-Spotted Spider Mite)",
+      "predicted_label": "Tomato - Target Spot",
+      "errors": 40,
+      "class_total": 335
+    },
+    {
+      "true_label": "Tomato - Early Blight",
+      "predicted_label": "Tomato - Target Spot",
+      "errors": 25,
+      "class_total": 200
+    },
+    {
+      "true_label": "Tomato - Septoria Leaf Spot",
+      "predicted_label": "Tomato - Target Spot",
+      "errors": 25,
+      "class_total": 354
+    },
+    {
+      "true_label": "Tomato - Early Blight",
+      "predicted_label": "Tomato - Late Blight",
+      "errors": 19,
+      "class_total": 200
+    },
+    {
+      "true_label": "Corn (Maize) - Northern Leaf Blight",
+      "predicted_label": "Corn (Maize) - Cercospora Leaf Spot (Gray Leaf Spot)",
+      "errors": 17,
+      "class_total": 197
+    },
+    {
+      "true_label": "Corn (Maize) - Cercospora Leaf Spot (Gray Leaf Spot)",
+      "predicted_label": "Corn (Maize) - Northern Leaf Blight",
+      "errors": 16,
+      "class_total": 103
+    },
+    {
+      "true_label": "Tomato - Target Spot",
+      "predicted_label": "Tomato - Healthy",
+      "errors": 13,
+      "class_total": 281
+    },
+    {
+      "true_label": "Tomato - Late Blight",
+      "predicted_label": "Tomato - Target Spot",
+      "errors": 12,
+      "class_total": 382
+    },
+    {
+      "true_label": "Tomato - Septoria Leaf Spot",
+      "predicted_label": "Tomato - Bacterial Spot",
+      "errors": 12,
+      "class_total": 354
+    },
+    {
+      "true_label": "Tomato - Spider Mites (Two-Spotted Spider Mite)",
+      "predicted_label": "Tomato - Healthy",
+      "errors": 12,
+      "class_total": 335
+    }
+  ]
+}
