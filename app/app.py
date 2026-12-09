@@ -369,12 +369,14 @@ def main() -> None:
         samples = list_bundled_samples()
         if samples:
             with st.expander("Try a sample", expanded=False):
-                sample_cols = st.columns(len(samples))
-                for col, sample_path in zip(sample_cols, samples):
-                    with col:
-                        label = SAMPLE_DISPLAY_NAMES.get(sample_path.name, sample_path.stem)
-                        st.image(str(sample_path), caption=label, use_column_width=True)
-                        if st.button("Use sample", key=f"use_{sample_path.name}", use_container_width=True):
+                for sample_path in samples:
+                    label = SAMPLE_DISPLAY_NAMES.get(sample_path.name, sample_path.stem)
+                    thumb_col, action_col = st.columns([1, 2.2])
+                    with thumb_col:
+                        st.image(str(sample_path), use_column_width=True)
+                    with action_col:
+                        st.markdown(f"**{label}**")
+                        if st.button("Use sample", key=f"use_{sample_path.name}"):
                             st.session_state["selected_sample_path"] = str(sample_path)
                             st.session_state["active_mode"] = "sample"
 
